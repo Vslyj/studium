@@ -1,1 +1,1 @@
-https://vslyj.github.io/nazev-repozitare/
+https://vslyj.github.io/vsb-studium/
