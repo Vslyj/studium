@@ -35,7 +35,7 @@
     position: sticky;
     top: 0;
     z-index: 100;
-    background: rgba(0, 0, 0, 0.94);
+    background: rgba(20, 23, 28, 0.92);
     backdrop-filter: blur(10px);
     border-bottom: 1px solid var(--border);
     padding: 10px 12px;
@@ -46,6 +46,25 @@
     align-items: center;
     max-width: 900px;
     margin: 0 auto 8px;
+  }
+  .subjects-btn {
+    background: var(--surface2);
+    color: var(--text);
+    border: 1px solid var(--border);
+    padding: 5px 10px;
+    border-radius: 8px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    transition: all 0.15s;
+  }
+  .subjects-btn:hover {
+    border-color: var(--accent);
+    color: #fff;
+    background: #282e3a;
   }
   .brand {
     font-weight: 800;
@@ -162,7 +181,8 @@
   }
   .opt-btn {
     text-align: left;
-    background: #050505;
+    background: #14181f;
+    box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.35);
     color: var(--text);
     border: 1.5px solid var(--border);
     border-radius: 10px;
@@ -174,7 +194,7 @@
     align-items: flex-start;
     gap: 10px;
   }
-  .opt-btn:hover:not(:disabled) { border-color: var(--accent); }
+  .opt-btn:hover:not(:disabled) { border-color: var(--accent); background: #181d26; }
   .opt-btn.selected { border-color: var(--accent); background: rgba(56, 189, 248, 0.12); }
   .opt-btn.correct { border-color: var(--ok); background: var(--ok-bg); }
   .opt-btn.correct-missed { border: 1.5px dashed var(--ok); background: rgba(34, 197, 94, 0.06); }
@@ -206,7 +226,8 @@
     display: flex;
     flex-direction: column;
     gap: 4px;
-    background: #080808;
+    background: #14181f;
+    box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.35);
     border: 1px solid var(--border);
     border-radius: 9px;
     padding: 9px 11px;
@@ -223,7 +244,8 @@
   .field-status.ok { color: var(--ok); }
   .field-status.bad { color: var(--bad); }
   input[type="text"], select {
-    background: #050505;
+    background: #14181f;
+    box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.35);
     color: var(--text);
     border: 1.5px solid var(--border);
     border-radius: 8px;
@@ -274,7 +296,8 @@
     margin-top: 14px;
     padding: 12px 14px;
     border-radius: 10px;
-    background: #080808;
+    background: #14181f;
+    box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.3);
     border: 1px solid var(--border);
     border-left: 4px solid var(--accent);
     font-size: 0.9rem;
@@ -293,7 +316,7 @@
     padding: 6px 8px;
     text-align: left;
   }
-  th { background: #050505; color: var(--accent); }
+  th { background: var(--surface2); color: var(--accent); }
   .flashcard {
     min-height: 190px;
     display: flex;
@@ -303,11 +326,13 @@
     text-align: center;
     cursor: pointer;
     padding: 24px;
-    background: #0a0a0a;
+    background: #151920;
+    box-shadow: inset 0 1px 4px rgba(0, 0, 0, 0.35);
     border: 1.5px solid var(--accent-dark);
   }
   .svg-wrap {
-    background: #000000;
+    background: #13171e;
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.35);
     border: 1px solid var(--border);
     border-radius: 8px;
     padding: 10px;
@@ -342,7 +367,8 @@
     margin-top: 10px;
   }
   .exam-num {
-    background: #050505;
+    background: #13171e;
+    box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.3);
     border: 1px solid var(--border);
     color: var(--muted);
     border-radius: 6px;
@@ -363,7 +389,8 @@
     gap: 6px;
     margin-top: 8px;
     padding: 8px;
-    background: #0a0a0a;
+    background: #14181f;
+    box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.3);
     border: 1px solid var(--border);
     border-radius: 8px;
   }
@@ -445,12 +472,13 @@
   }
   .tracker-bar {
     height: 10px;
-    background: #141414;
+    background: #12151b;
+    box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.45);
     border-radius: 999px;
     overflow: hidden;
     display: flex;
     margin-bottom: 9px;
-    border: 1px solid #222;
+    border: 1px solid var(--border);
   }
   .tracker-seg.mastered { background: var(--ok); transition: width 0.25s; }
   .tracker-seg.partial { background: var(--warn); transition: width 0.25s; }
@@ -469,7 +497,7 @@
     border-radius: 999px;
     font-weight: 600;
     border: 1px solid var(--border);
-    background: #080808;
+    background: #14181f;
     cursor: pointer;
     color: var(--text);
     transition: 0.15s;
@@ -493,7 +521,8 @@
     font-size: 0.84rem;
     cursor: pointer;
     border: 1.5px solid var(--border);
-    background: #080808;
+    background: #14181f;
+    box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.3);
     color: var(--text);
     transition: 0.15s;
     text-align: center;
@@ -510,9 +539,9 @@
     display: inline-block;
     font-size: 0.72rem;
     font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-    background: #141414;
+    background: var(--surface2);
     color: var(--muted);
-    border: 1px solid #333;
+    border: 1px solid var(--border);
     border-radius: 5px;
     padding: 1px 5px;
     margin-left: 6px;
@@ -535,7 +564,8 @@
   .exam-timer.bad { color: var(--bad); border-color: var(--bad); background: var(--bad-bg); }
   .kmap-grid-wrap {
     display: inline-block;
-    background: #050505;
+    background: #14181f;
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.35);
     border: 1px solid var(--border);
     border-radius: 10px;
     padding: 12px;
@@ -556,12 +586,12 @@
     padding: 6px 10px;
     font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
     font-size: 0.82rem;
-    background: #0a0a0a;
+    background: var(--surface2);
   }
   .kmap-cell-btn {
     width: 48px;
     height: 44px;
-    background: #0b0b0b;
+    background: #161a22;
     border: none;
     font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
     font-size: 1.05rem;
@@ -573,7 +603,7 @@
     justify-content: center;
     line-height: 1.1;
   }
-  .kmap-cell-btn:hover { background: #161616; }
+  .kmap-cell-btn:hover { background: #222731; }
   .kmap-cell-btn .m-idx {
     font-size: 0.62rem;
     font-weight: 500;
@@ -583,13 +613,121 @@
   .kmap-v0 { color: var(--bad); }
   .kmap-vx { color: var(--warn); }
 
+
+  /* --- TEORIE DESKA & PROGRESS --- */
+  .theory-progress-box {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 14px 16px;
+    margin-bottom: 14px;
+  }
+  .theory-progress-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+    font-weight: 700;
+  }
+  .theory-progress-bar {
+    height: 12px;
+    background: #12151b;
+    box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.45);
+    border-radius: 999px;
+    overflow: hidden;
+    border: 1px solid var(--border);
+  }
+  .theory-progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #2ea063, #34d399);
+    transition: width 0.3s ease;
+  }
+  .theory-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 12px;
+  }
+  .theory-tile {
+    text-align: left;
+    background: var(--surface);
+    color: var(--text);
+    border: 1.5px solid var(--border);
+    border-radius: var(--radius);
+    padding: 16px;
+    cursor: pointer;
+    transition: all 0.16s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 12px;
+    min-height: 128px;
+  }
+  .theory-tile:hover {
+    border-color: var(--accent);
+    transform: translateY(-1px);
+  }
+  .theory-tile.completed {
+    background: rgba(46, 160, 99, 0.16);
+    border-color: var(--ok);
+    box-shadow: 0 0 0 1px rgba(46, 160, 99, 0.25) inset;
+  }
+  .theory-tile.completed .theory-tile-title {
+    color: #86efac;
+  }
+  .theory-tile-title {
+    font-size: 1.02rem;
+    font-weight: 700;
+    color: #e5e7eb;
+    line-height: 1.35;
+  }
+  .theory-tile-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.8rem;
+    color: var(--muted);
+    gap: 8px;
+  }
+  .theory-tile-badge {
+    padding: 3px 8px;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 0.75rem;
+    background: var(--surface2);
+    border: 1px solid var(--border);
+    color: var(--text);
+  }
+  .theory-tile.completed .theory-tile-badge {
+    background: var(--ok);
+    border-color: var(--ok);
+    color: #052e16;
+  }
+  .theory-practice-block {
+    margin-top: 18px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+  }
+  .theory-practice-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+
 </style>
 </head>
 <body>
 
 <header>
   <div class="header-top">
-    <div class="brand">ZDS – trenažér <span class="tag">FEI VŠB-TUO</span> <span style="font-weight:300;font-size:0.8rem;color:var(--muted)">by Jakub Veselý</span></div>
+    <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
+      <a href="../index.html" class="subjects-btn" title="Zpět na rozcestník předmětů">← Předměty</a>
+      <div class="brand">ZDS <span style="font-weight:300;font-size:0.8rem;color:var(--muted)">by Jakub Veselý</span></div>
+    </div>
     <div class="stats-pill" id="globalStats">Zvládnuto: 0 / 0</div>
   </div>
   <nav id="mainNav">
@@ -612,6 +750,7 @@
 window.THEORY = [
   {
     id: "bool",
+    topic: "Booleova algebra & K-mapy",
     title: "1. Booleova algebra, mintermy, maxtermy a K-mapy",
     body: `
       <h3>Definice Booleovy funkce a axiomy</h3>
@@ -637,6 +776,7 @@ window.THEORY = [
   },
   {
     id: "num",
+    topic: "Číselné soustavy & NZVC",
     title: "2. Číselné soustavy, dvojkový doplněk a příznaky NZVC",
     body: `
       <h3>Polynom číselné soustavy</h3>
@@ -659,6 +799,7 @@ window.THEORY = [
   },
   {
     id: "fixed_bcd",
+    topic: "Pevná řádová čárka (Qm.f) & BCD",
     title: "3. Pevná řádová čárka (Qm.f) a BCD kódy",
     body: `
       <h3>Formát pevné řádové čárky Qm.f</h3>
@@ -678,6 +819,7 @@ window.THEORY = [
   },
   {
     id: "float",
+    topic: "Pohyblivá řádová čárka (IEEE 754)",
     title: "4. Pohyblivá řádová čárka (IEEE 754-2008)",
     body: `
       <h3>Formule a parametry IEEE 754-2008</h3>
@@ -698,6 +840,7 @@ window.THEORY = [
   },
   {
     id: "unicode",
+    topic: "ASCII & Unicode (UTF-8/16/32)",
     title: "5. Kódování znaků (ASCII, Unicode, UTF-8 / 16 / 32)",
     body: `
       <h3>ASCII a Unicode</h3>
@@ -721,6 +864,7 @@ window.THEORY = [
   },
   {
     id: "fsm_c",
+    topic: "FSM & Bitové operace v C",
     title: "6. Stavové automaty (FSM) a bitové operace v C",
     body: `
       <h3>Konečné stavové automaty (FSM)</h3>
@@ -924,7 +1068,7 @@ window.QUESTIONS = [
     points: 5,
     type: "input",
     boolKmap: { vars: 3, truth: [1, 1, 0, 1, 1, 0, 'X', 0], mode: "either" },
-    svg: "<svg width='320' height='145' viewBox='0 0 320 145' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='320' height='145' fill='#000000'/><text x='15' y='25' fill='#94a3b8' font-size='12' font-family='monospace'>K-mapa f(a,b,c) = Π M(2,5,7) · Π D(6)</text><text x='85' y='48' fill='#38bdf8' font-size='12' font-family='monospace'>bc:  00   01   11   10</text><text x='35' y='75' fill='#38bdf8' font-size='12' font-family='monospace'>a=0</text><text x='35' y='108' fill='#38bdf8' font-size='12' font-family='monospace'>a=1</text><rect x='75' y='55' width='210' height='66' fill='none' stroke='#334155' stroke-width='1.5'/><line x1='127' y1='55' x2='127' y2='121' stroke='#334155'/><line x1='180' y1='55' x2='180' y2='121' stroke='#334155'/><line x1='232' y1='55' x2='232' y2='121' stroke='#334155'/><line x1='75' y1='88' x2='285' y2='88' stroke='#334155'/><text x='97' y='76' fill='#22c55e' font-size='14' font-family='monospace'>1</text><text x='150' y='76' fill='#22c55e' font-size='14' font-family='monospace'>1</text><text x='202' y='76' fill='#22c55e' font-size='14' font-family='monospace'>1</text><text x='255' y='76' fill='#ef4444' font-size='14' font-family='monospace'>0</text><text x='97' y='109' fill='#22c55e' font-size='14' font-family='monospace'>1</text><text x='150' y='109' fill='#ef4444' font-size='14' font-family='monospace'>0</text><text x='202' y='109' fill='#ef4444' font-size='14' font-family='monospace'>0</text><text x='255' y='109' fill='#f59e0b' font-size='14' font-family='monospace'>X</text></svg>",
+    svg: "<svg width='320' height='145' viewBox='0 0 320 145' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='320' height='145' fill='#13171e'/><text x='15' y='25' fill='#94a3b8' font-size='12' font-family='monospace'>K-mapa f(a,b,c) = Π M(2,5,7) · Π D(6)</text><text x='85' y='48' fill='#38bdf8' font-size='12' font-family='monospace'>bc:  00   01   11   10</text><text x='35' y='75' fill='#38bdf8' font-size='12' font-family='monospace'>a=0</text><text x='35' y='108' fill='#38bdf8' font-size='12' font-family='monospace'>a=1</text><rect x='75' y='55' width='210' height='66' fill='none' stroke='#334155' stroke-width='1.5'/><line x1='127' y1='55' x2='127' y2='121' stroke='#334155'/><line x1='180' y1='55' x2='180' y2='121' stroke='#334155'/><line x1='232' y1='55' x2='232' y2='121' stroke='#334155'/><line x1='75' y1='88' x2='285' y2='88' stroke='#334155'/><text x='97' y='76' fill='#22c55e' font-size='14' font-family='monospace'>1</text><text x='150' y='76' fill='#22c55e' font-size='14' font-family='monospace'>1</text><text x='202' y='76' fill='#22c55e' font-size='14' font-family='monospace'>1</text><text x='255' y='76' fill='#ef4444' font-size='14' font-family='monospace'>0</text><text x='97' y='109' fill='#22c55e' font-size='14' font-family='monospace'>1</text><text x='150' y='109' fill='#ef4444' font-size='14' font-family='monospace'>0</text><text x='202' y='109' fill='#ef4444' font-size='14' font-family='monospace'>0</text><text x='255' y='109' fill='#f59e0b' font-size='14' font-family='monospace'>X</text></svg>",
     q: "Z K-mapy pro funkci f(a,b,c) = Π M(2,5,7) · Π D(6) určete minimální součinový tvar (ÚNF) nebo minimální součtový tvar (ÚNDF).\n(Např. (b' + c) * (a' + c') nebo b'c' + a'c):",
     answer: "(b' + c) * (a' + c')  nebo  b'c' + a'c",
     accept: ["(b'+c)*(a'+c')", "b'c'+a'c"],
@@ -2114,7 +2258,7 @@ window.QUESTIONS = [
     zk: true,
     points: 1,
     type: "multifield",
-    svg: "<svg width='320' height='120' viewBox='0 0 320 120' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='320' height='120' fill='#000000'/><circle cx='65' cy='65' r='34' fill='#111111' stroke='#38bdf8' stroke-width='2'/><text x='65' y='69' text-anchor='middle' fill='#f8fafc' font-size='13' font-family='sans-serif'>jahoda</text><circle cx='255' cy='65' r='34' fill='#111111' stroke='#38bdf8' stroke-width='2'/><text x='255' y='69' text-anchor='middle' fill='#f8fafc' font-size='13' font-family='sans-serif'>slunce</text><line x1='102' y1='65' x2='215' y2='65' stroke='#ef4444' stroke-width='2.5'/><polygon points='218,65 208,60 208,70' fill='#ef4444'/><text x='160' y='53' text-anchor='middle' fill='#fca5a5' font-size='13' font-weight='bold' font-family='monospace'>duha / dest</text></svg>",
+    svg: "<svg width='320' height='120' viewBox='0 0 320 120' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='320' height='120' fill='#13171e'/><circle cx='65' cy='65' r='34' fill='#1b1f26' stroke='#38bdf8' stroke-width='2'/><text x='65' y='69' text-anchor='middle' fill='#f8fafc' font-size='13' font-family='sans-serif'>jahoda</text><circle cx='255' cy='65' r='34' fill='#1b1f26' stroke='#38bdf8' stroke-width='2'/><text x='255' y='69' text-anchor='middle' fill='#f8fafc' font-size='13' font-family='sans-serif'>slunce</text><line x1='102' y1='65' x2='215' y2='65' stroke='#ef4444' stroke-width='2.5'/><polygon points='218,65 208,60 208,70' fill='#ef4444'/><text x='160' y='53' text-anchor='middle' fill='#fca5a5' font-size='13' font-weight='bold' font-family='monospace'>duha / dest</text></svg>",
     q: "Pro červeně vyznačenou hranu na obrázku doplňte chybějící údaje do věty o činnosti Mealyho automatu:\n„FSM se nachází v současném stavu [1] a při předcházejícím vstupu [2] generuje současný výstup [3] a přechází do následujícího stavu [4].“",
     fields: [
       { label: "[1] Současný stav:", answer: "jahoda", accept: ["jahoda"], placeholder: "název stavu" },
@@ -3052,7 +3196,7 @@ function buildKMapSvg(numVars, truthTable, titleText) {
   if (numVars === 3) {
     const colGray = [0, 1, 3, 2];
     let svg = `<svg width='320' height='145' viewBox='0 0 320 145' xmlns='http://www.w3.org/2000/svg'>`;
-    svg += `<rect x='0' y='0' width='320' height='145' fill='#000000'/>`;
+    svg += `<rect x='0' y='0' width='320' height='145' fill='#13171e'/>`;
     svg += `<text x='15' y='24' fill='#94a3b8' font-size='11.5' font-family='monospace'>${titleText}</text>`;
     svg += `<text x='82' y='48' fill='#38bdf8' font-size='12' font-family='monospace'>bc:  00   01   11   10</text>`;
     svg += `<text x='32' y='76' fill='#38bdf8' font-size='12' font-family='monospace'>a=0</text>`;
@@ -3075,7 +3219,7 @@ function buildKMapSvg(numVars, truthTable, titleText) {
     const gray = [0, 1, 3, 2];
     const labels = ['00', '01', '11', '10'];
     let svg = `<svg width='320' height='195' viewBox='0 0 320 195' xmlns='http://www.w3.org/2000/svg'>`;
-    svg += `<rect x='0' y='0' width='320' height='195' fill='#000000'/>`;
+    svg += `<rect x='0' y='0' width='320' height='195' fill='#13171e'/>`;
     svg += `<text x='15' y='22' fill='#94a3b8' font-size='11' font-family='monospace'>${titleText}</text>`;
     svg += `<text x='72' y='44' fill='#38bdf8' font-size='12' font-family='monospace'>cd:  00   01   11   10</text>`;
     svg += `<rect x='82' y='52' width='200' height='124' fill='none' stroke='#334155' stroke-width='1.5'/>`;
@@ -3738,20 +3882,46 @@ window.QUESTIONS.forEach(q => {
   }
 });
 
-const STORAGE_KEY = "zds_trenazer_state_v6_9";
+const STORAGE_KEY = "zds_trenazer_state_v8_0";
+const ALL_TOPICS = [
+  "Booleova algebra & K-mapy",
+  "Číselné soustavy & NZVC",
+  "Pevná řádová čárka (Qm.f) & BCD",
+  "Pohyblivá řádová čárka (IEEE 754)",
+  "ASCII & Unicode (UTF-8/16/32)",
+  "FSM & Bitové operace v C"
+];
+
+// Přiřazení okruhů ke všem 110 kartičkám podle indexů
+window.CARDS.forEach((c, idx) => {
+  if (c.topic) return;
+  if (idx <= 19) c.topic = "Booleova algebra & K-mapy";
+  else if (idx <= 39) c.topic = "Číselné soustavy & NZVC";
+  else if (idx <= 57) c.topic = "Pevná řádová čárka (Qm.f) & BCD";
+  else if (idx <= 77) c.topic = "Pohyblivá řádová čárka (IEEE 754)";
+  else if (idx <= 95) c.topic = "ASCII & Unicode (UTF-8/16/32)";
+  else c.topic = "FSM & Bitové operace v C";
+});
+
 let state = {
   tab: "teorie",
+  activeTheoryId: null, // null = deska okruhů, jinak id okruhu
+  theoryPool: [],
+  theoryQIdx: 0,
   qStatus: {},       // q.id -> 'mastered' | 'partial' | 'unknown' (undefined = Nové)
   cardStatus: {},    // card index -> 'mastered' | 'partial' | 'unknown' (undefined = Nové)
   starred: {},
-  topicFilter: "Vše",
+  selectedTopics: [], // [] = Všechny okruhy, jinak pole vybraných okruhů (multi-select)
+  specialTopicMode: null, // null | "Označené" | "Náhodná"
   kindFilter: "Vše",  // "Vše" | "teorie" | "praxe"
   phaseFilter: "Vše", // "Vše" | "mastered" | "partial" | "unknown" | "new"
   cardFilter: "Vše",  // "Vše" | "mastered" | "partial" | "unknown" | "new"
+  cardSelectedTopics: [], // [] = Všechny okruhy, jinak pole vybraných okruhů pro kartičky
   practicePool: [],
   qIdx: 0,
   randomPracticeQ: generateProceduralQuestion("Vše"),
   examDurationMin: 45,
+  examHistory: [],
   quiz: null,
   genMode: "dril",   // "dril" | "kmap"
   genTopic: "Vše",
@@ -3781,14 +3951,58 @@ function isTheoreticalQuestion(q) {
   return q.type === "single" || q.type === "multi";
 }
 
-function getFilteredQuestionsByTopicAndKind(topic, kind = state.kindFilter) {
+function getTopicQuestions(topicName) {
+  return window.QUESTIONS.filter(q => q.topic === topicName);
+}
+
+function getTheoryTopicStats(topicName) {
+  const qs = getTopicQuestions(topicName);
+  const mastered = qs.filter(q => getQPhase(q.id) === "mastered").length;
+  const completed = qs.length > 0 && mastered === qs.length;
+  return { total: qs.length, mastered, completed };
+}
+
+function getOverallTheoryProgress() {
+  const allTopicQs = window.QUESTIONS.filter(q => ALL_TOPICS.includes(q.topic));
+  const mastered = allTopicQs.filter(q => getQPhase(q.id) === "mastered").length;
+  const total = allTopicQs.length;
+  const pct = total > 0 ? Math.round((mastered / total) * 100) : 0;
+  const completedTopics = ALL_TOPICS.filter(t => getTheoryTopicStats(t).completed).length;
+  return { mastered, total, pct, completedTopics, totalTopics: ALL_TOPICS.length };
+}
+
+function buildTheoryPracticePool(topicName, onlyUnmastered = false) {
+  let base = getTopicQuestions(topicName);
+  if (onlyUnmastered) {
+    const unmastered = base.filter(q => getQPhase(q.id) !== "mastered");
+    if (unmastered.length > 0) base = unmastered;
+  }
+  state.theoryPool = base.map(q => {
+    const cloned = cloneAndShuffleQuestion(q);
+    cloned._answered = false;
+    cloned._tempAns = null;
+    return cloned;
+  });
+  state.theoryQIdx = 0;
+}
+
+function openTheoryTopic(topicId) {
+  const item = window.THEORY.find(t => t.id === topicId);
+  if (!item) return;
+  state.activeTheoryId = topicId;
+  buildTheoryPracticePool(item.topic, false);
+  saveState();
+  render();
+}
+
+function getFilteredQuestionsByTopicAndKind(kind = state.kindFilter) {
   let base;
-  if (topic === "Označené") {
+  if (state.specialTopicMode === "Označené") {
     base = window.QUESTIONS.filter(q => !!state.starred[q.id]);
-  } else if (topic === "Vše") {
-    base = window.QUESTIONS;
+  } else if (Array.isArray(state.selectedTopics) && state.selectedTopics.length > 0) {
+    base = window.QUESTIONS.filter(q => state.selectedTopics.includes(q.topic));
   } else {
-    base = window.QUESTIONS.filter(q => q.topic === topic);
+    base = window.QUESTIONS;
   }
   if (kind === "teorie") {
     base = base.filter(q => isTheoreticalQuestion(q));
@@ -3798,8 +4012,8 @@ function getFilteredQuestionsByTopicAndKind(topic, kind = state.kindFilter) {
   return base;
 }
 
-function rebuildPracticePool(topic, phase = state.phaseFilter, kind = state.kindFilter) {
-  let base = getFilteredQuestionsByTopicAndKind(topic, kind);
+function rebuildPracticePool(phase = state.phaseFilter, kind = state.kindFilter) {
+  let base = getFilteredQuestionsByTopicAndKind(kind);
   if (phase && phase !== "Vše") {
     base = base.filter(q => getQPhase(q.id) === phase);
   }
@@ -3812,8 +4026,16 @@ function rebuildPracticePool(topic, phase = state.phaseFilter, kind = state.kind
   state.qIdx = 0;
 }
 
-function rebuildCardPool(phase = state.cardFilter) {
+function getFilteredCardIndicesByTopics() {
   let indices = window.CARDS.map((_, i) => i);
+  if (Array.isArray(state.cardSelectedTopics) && state.cardSelectedTopics.length > 0) {
+    indices = indices.filter(i => state.cardSelectedTopics.includes(window.CARDS[i].topic));
+  }
+  return indices;
+}
+
+function rebuildCardPool(phase = state.cardFilter) {
+  let indices = getFilteredCardIndicesByTopics();
   if (phase && phase !== "Vše") {
     indices = indices.filter(i => getCardPhase(i) === phase);
   }
@@ -3824,26 +4046,29 @@ function rebuildCardPool(phase = state.cardFilter) {
 }
 
 try {
-  // Odstranění starých klíčů, aby se po otevření neobnovil zbytkový progres
-  ["zds_trenazer_state_v6_8", "zds_trenazer_state_v6_7", "zds_trenazer_state_v6_5", "zds_trenazer_state_v6", "zds_trenazer_state_v5", "zds_trenazer_state_v3"].forEach(k => {
+  ["zds_trenazer_state_v7_0", "zds_trenazer_state_v6_9", "zds_trenazer_state_v6_8", "zds_trenazer_state_v6_7", "zds_trenazer_state_v6_5", "zds_trenazer_state_v6", "zds_trenazer_state_v5", "zds_trenazer_state_v3"].forEach(k => {
     try { localStorage.removeItem(k); } catch (e) {}
   });
   const saved = JSON.parse(localStorage.getItem(STORAGE_KEY));
   if (saved) {
-    if (saved.qStatus) {
-      state.qStatus = saved.qStatus;
-    } else if (saved.solved) {
-      Object.entries(saved.solved).forEach(([k, v]) => {
-        if (v === true) state.qStatus[k] = "mastered";
-        else if (v === false) state.qStatus[k] = "unknown";
-      });
-    }
+    if (saved.qStatus) state.qStatus = saved.qStatus;
     if (saved.cardStatus) state.cardStatus = saved.cardStatus;
     if (saved.starred) state.starred = saved.starred;
     if (saved.genStats) state.genStats = saved.genStats;
     if (typeof saved.examDurationMin === "number") state.examDurationMin = saved.examDurationMin;
+    if (Array.isArray(saved.examHistory)) state.examHistory = saved.examHistory;
+    if (Array.isArray(saved.selectedTopics)) state.selectedTopics = saved.selectedTopics.filter(t => ALL_TOPICS.includes(t));
+    if (Array.isArray(saved.cardSelectedTopics)) state.cardSelectedTopics = saved.cardSelectedTopics.filter(t => ALL_TOPICS.includes(t));
     if (saved.tab && typeof saved.tab === "string") state.tab = saved.tab;
-    if (saved.quiz && Array.isArray(saved.quiz.questions)) {
+    if (saved.activeTheoryId && window.THEORY.some(t => t.id === saved.activeTheoryId)) {
+      state.activeTheoryId = saved.activeTheoryId;
+      const thObj = window.THEORY.find(t => t.id === saved.activeTheoryId);
+      if (thObj) buildTheoryPracticePool(thObj.topic, false);
+    }
+    if (saved.quiz && Array.isArray(saved.quiz.questions) && saved.quiz.questions.length > 0 && Array.isArray(saved.quiz.answers)) {
+      if (typeof saved.quiz.idx !== "number" || saved.quiz.idx < 0 || saved.quiz.idx >= saved.quiz.questions.length) {
+        saved.quiz.idx = 0;
+      }
       state.quiz = saved.quiz;
     }
   }
@@ -3855,11 +4080,15 @@ function saveState() {
   try {
     localStorage.setItem(STORAGE_KEY, JSON.stringify({
       tab: state.tab,
+      activeTheoryId: state.activeTheoryId,
       qStatus: state.qStatus,
       cardStatus: state.cardStatus,
       starred: state.starred,
+      selectedTopics: state.selectedTopics,
+      cardSelectedTopics: state.cardSelectedTopics,
       genStats: state.genStats,
       examDurationMin: state.examDurationMin,
+      examHistory: state.examHistory,
       quiz: state.quiz
     }));
   } catch (e) {}
@@ -3867,11 +4096,15 @@ function saveState() {
 }
 
 function resetQuestionsProgress(askConfirm = true) {
-  if (askConfirm && !confirm("Opravdu chceš vynulovat veškerý progres u otázek?")) return false;
+  if (askConfirm && !confirm("Opravdu chceš vynulovat veškerý progres u otázek (včetně pokroku v teorii)?")) return false;
   state.qStatus = {};
   window.QUESTIONS.forEach(q => { q._answered = false; q._tempAns = null; });
   state.phaseFilter = "Vše";
-  rebuildPracticePool(state.topicFilter, "Vše", state.kindFilter);
+  rebuildPracticePool("Vše", state.kindFilter);
+  if (state.activeTheoryId) {
+    const thObj = window.THEORY.find(t => t.id === state.activeTheoryId);
+    if (thObj) buildTheoryPracticePool(thObj.topic, false);
+  }
   saveState();
   return true;
 }
@@ -3907,16 +4140,17 @@ function getQuestionStats(list = window.QUESTIONS) {
   return { total: list.length, mastered, partial, unknown, fresh };
 }
 
-function getCardStats() {
+function getCardStats(indices = null) {
+  const targetIndices = Array.isArray(indices) ? indices : window.CARDS.map((_, i) => i);
   let mastered = 0, partial = 0, unknown = 0, fresh = 0;
-  window.CARDS.forEach((_, i) => {
+  targetIndices.forEach(i => {
     const p = getCardPhase(i);
     if (p === "mastered") mastered++;
     else if (p === "partial") partial++;
     else if (p === "unknown") unknown++;
     else fresh++;
   });
-  return { total: window.CARDS.length, mastered, partial, unknown, fresh };
+  return { total: targetIndices.length, mastered, partial, unknown, fresh };
 }
 
 function updateStats() {
@@ -3967,10 +4201,6 @@ function renderPhaseTracker(stats, activePhase, labelTitle, clickable = true) {
   `;
 }
 
-// Vyhodnocení fáze otázky podle počtu chyb a počtu odpovědí/položek v otázce:
-// - Umí ('mastered'): 0 chyb (vše správně)
-// - Umí částečně ('partial'): 1–2 chyby podle počtu položek v otázce (ale alespoň 1 správná část!)
-// - Neumí ('unknown'): zbytek (vše špatně nebo více chyb než povoluje částečná znalost)
 function classifyQuestionPhase(q, ans) {
   if (ans === null || ans === undefined) return "unknown";
 
@@ -4027,8 +4257,8 @@ function normalizeBoolAliases(s) {
     .replace(/[¬!~]\s*([a-dA-D])/g, "$1'")
     .replace(/[·∧&]/g, "*")
     .replace(/[∨|]/g, "+")
-    .replace(/\bAND\b/gi, "*")
-    .replace(/\bOR\b/gi, "+")
+    .replace(/AND/gi, "*")
+    .replace(/OR/gi, "+")
     .replace(/^f(?:\([^)]*\))?\s*=\s*/i, "")
     .replace(/\s+/g, "");
   out = out.replace(/([a-dA-D01')\]])(?=[a-dA-D(\[])/g, "$1*");
@@ -4136,82 +4366,123 @@ function checkSingleField(val, acceptList, qObj = null) {
   const n2 = normExpr(val);
   const b1 = normExpr(normalizeBoolAliases(val));
   const d1 = stripTrailingDecimalZeros(val);
-  if (!n1) return false;
-  if (qObj && qObj.isBoolInput) {
-    if (acceptList.some(a => areBoolExpressionsEquivalent(val, a))) return true;
-  }
   return acceptList.some(a => {
-    return normStr(a) === n1 ||
-           normExpr(a) === n2 ||
-           normExpr(normalizeBoolAliases(a)) === b1 ||
-           stripTrailingDecimalZeros(a) === d1;
+    if (normStr(a) === n1) return true;
+    if (normExpr(a) === n2) return true;
+    if (b1 && normExpr(normalizeBoolAliases(a)) === b1) return true;
+    if (d1 && stripTrailingDecimalZeros(a) === d1) return true;
+    if (qObj && qObj.isBoolInput && areBoolExpressionsEquivalent(val, a)) return true;
+    return false;
   });
 }
 
-function scoreQuestion(q, ans, maxPts) {
-  const pts = maxPts !== undefined ? maxPts : (q.examPoints || q.points || 1);
-  if (ans === null || ans === undefined) return 0;
+function evaluateAnswer(q, ans) {
+  if (ans === null || ans === undefined) return false;
+  if (q.type === "single") return !!(q.options[ans] && q.options[ans].ok);
+  if (q.type === "multi") {
+    if (!Array.isArray(ans)) return false;
+    const okIdx = q.options.map((o, i) => o.ok ? i : -1).filter(i => i >= 0);
+    return okIdx.length === ans.length && okIdx.every(i => ans.includes(i));
+  }
+  if (q.type === "input") return checkSingleField(ans, q.accept, q);
+  if (q.type === "multifield") {
+    if (!Array.isArray(ans)) return false;
+    return q.fields.every((f, idx) => checkSingleField(ans[idx] || "", f.accept));
+  }
+  return false;
+}
 
-  if (q.type === "single") {
-    const opt = q.options[ans];
-    if (!opt) return 0;
-    if (opt.ok) return pts;
-    return q.neg ? -pts : 0;
+function scoreQuestion(q, ans, weight) {
+  const w = weight || q.examPoints || q.points || 1;
+  if (!isQuestionFilled(q, ans)) return 0;
+  if (q.type === "single" || q.type === "input") {
+    if (evaluateAnswer(q, ans)) return w;
+    return q.neg ? -w : 0;
   }
   if (q.type === "multi") {
     if (!Array.isArray(ans) || ans.length === 0) return 0;
     const totalOk = q.options.filter(o => o.ok).length;
-    let good = 0, bad = 0;
-    ans.forEach(i => {
-      if (q.options[i] && q.options[i].ok) good++;
-      else bad++;
+    let right = 0, wrong = 0;
+    q.options.forEach((o, i) => {
+      if (ans.includes(i)) {
+        if (o.ok) right++;
+        else wrong++;
+      }
     });
-    const raw = ((good - bad) / totalOk) * pts;
-    if (q.neg) return Math.round(raw * 100) / 100;
+    if (q.neg) {
+      return wrong === 0 && right === totalOk ? w : -w;
+    }
+    const raw = ((right - wrong) / Math.max(1, totalOk)) * w;
     return Math.max(0, Math.round(raw * 100) / 100);
-  }
-  if (q.type === "input") {
-    if (typeof ans !== "string" || !ans.trim()) return 0;
-    const ok = checkSingleField(ans, q.accept, q);
-    if (ok) return pts;
-    return q.neg ? -pts : 0;
   }
   if (q.type === "multifield") {
     if (!Array.isArray(ans)) return 0;
-    let correctFields = 0;
-    let filledWrong = 0;
+    const total = q.fields.length;
+    let okCount = 0;
     q.fields.forEach((f, idx) => {
-      const v = ans[idx] || "";
-      if (checkSingleField(v, f.accept)) correctFields++;
-      else if (v.trim() !== "") filledWrong++;
+      if (checkSingleField(ans[idx] || "", f.accept)) okCount++;
     });
-    if (correctFields === 0 && filledWrong === 0) return 0;
-    const ratio = correctFields / q.fields.length;
-    if (q.neg && correctFields === 0 && filledWrong > 0) return -pts;
-    return Math.round(ratio * pts * 100) / 100;
+    const raw = (okCount / Math.max(1, total)) * w;
+    return Math.round(raw * 100) / 100;
   }
-  return 0;
+  return evaluateAnswer(q, ans) ? w : (q.neg ? -w : 0);
 }
 
-function evaluateAnswer(q, ans) {
-  const pts = q.examPoints || q.points || 1;
-  return scoreQuestion(q, ans, pts) >= pts - 0.001;
+function computeExamScore(qz) {
+  let pts = 0;
+  let maxPts = 0;
+  qz.questions.forEach((q, i) => {
+    const w = q.examPoints || q.points || 1;
+    maxPts += w;
+    const ans = qz.answers[i];
+    if (!isQuestionFilled(q, ans)) return;
+    if (evaluateAnswer(q, ans)) {
+      pts += w;
+    } else if (q.neg) {
+      pts -= w;
+    }
+  });
+  return { pts, maxPts };
+}
+
+function renderBoolKeypad(show) {
+  if (!show) return "";
+  const keys = [
+    { label: "a", ins: "a", cls: "" },
+    { label: "b", ins: "b", cls: "" },
+    { label: "c", ins: "c", cls: "" },
+    { label: "d", ins: "d", cls: "" },
+    { label: "a'", ins: "a'", cls: "neg-var" },
+    { label: "b'", ins: "b'", cls: "neg-var" },
+    { label: "c'", ins: "c'", cls: "neg-var" },
+    { label: "d'", ins: "d'", cls: "neg-var" },
+    { label: "'", ins: "'", cls: "op" },
+    { label: "+", ins: " + ", cls: "op" },
+    { label: "*", ins: " * ", cls: "op" },
+    { label: "(", ins: "(", cls: "op" },
+    { label: ")", ins: ")", cls: "op" }
+  ];
+  return `<div class="bool-keypad" id="boolKeypad">
+    ${keys.map(k => `<button type="button" class="bool-key ${k.cls}" data-ins="${k.ins}">${k.label}</button>`).join("")}
+    <button type="button" class="bool-key act" data-act="bksp">⌫</button>
+    <button type="button" class="bool-key act" data-act="clear">Smazat</button>
+  </div>`;
 }
 
 function renderQuestionCard(q, opts = {}) {
-  const isAnswered = opts.answered !== undefined ? opts.answered : false;
+  const isAnswered = !!opts.answered;
   const userAns = opts.userAns;
-  const displayPts = opts.showPoints ? (q.examPoints || q.points || 1) : null;
-
+  const pts = opts.pointsOverride || q.points || 1;
   const isStarred = q.id ? !!state.starred[q.id] : false;
   let html = `<div class="card">`;
-  html += `<div class="card-top-row"><div><span class="badge">${q.topic}</span>`;
-  if (displayPts !== null) html += `<span class="badge pts">Max ${displayPts} b.</span>`;
-  else if (q.zk) html += `<span class="badge zk">Zkoušková</span>`;
-  if (q.neg) html += `<span class="badge neg">Záporné body!</span>`;
+  html += `<div class="card-top-row"><div>`;
+  html += `<span class="badge">${q.topic}</span>`;
+  if (q.zk) html += `<span class="badge zk">Zkouškový okruh</span>`;
+  if (q.neg) html += `<span class="badge neg">Záporné body při chybě</span>`;
+  html += `<span class="badge pts">${pts} ${pts === 1 ? 'bod' : pts < 5 ? 'body' : 'bodů'}</span>`;
   html += `</div>`;
   if (q.id) {
-    html += `<button type="button" class="star-btn ${isStarred ? 'starred' : ''}" data-star="${q.id}" title="Označit otázku hvězdičkou">${isStarred ? '★ Označeno' : '☆ Označit'}</button>`;
+    html += `<button type="button" class="star-btn ${isStarred ? 'starred' : ''}" data-star="${q.id}" title="Uložit otázku do vlastního výběru">${isStarred ? '★ Označeno' : '☆ Označit'}</button>`;
   }
   html += `</div>`;
   if (q.svg) html += `<div class="svg-wrap">${q.svg}</div>`;
@@ -4222,79 +4493,68 @@ function renderQuestionCard(q, opts = {}) {
     q.options.forEach((o, i) => {
       let cls = "opt-btn";
       if (isAnswered) {
-        if (o.ok && userAns === i) cls += " correct";
-        else if (o.ok) cls += " correct-missed";
+        if (o.ok) cls += " correct";
         else if (userAns === i) cls += " wrong";
       } else if (userAns === i) {
         cls += " selected";
       }
       html += `<button class="${cls}" data-opt="${i}" ${isAnswered && !opts.allowChange ? "disabled" : ""}>
-        <span class="opt-mark">${i + 1}. ${String.fromCharCode(65 + i)})</span>
-        <div><div>${o.text}</div>${isAnswered && o.exp ? `<div class="opt-exp">${o.exp}</div>` : ""}</div>
+        <span class="opt-mark">${String.fromCharCode(65 + i)})</span>
+        <div>
+          <div>${o.text}</div>
+          ${isAnswered && o.exp ? `<div class="opt-exp">${o.ok ? '✓ ' : '• '}${o.exp}</div>` : ""}
+        </div>
       </button>`;
     });
     html += `</div>`;
   } else if (q.type === "multi") {
     const sel = Array.isArray(userAns) ? userAns : [];
-    html += `<div class="options">`;
+    html += `<div style="font-size:0.82rem;color:var(--muted);margin-bottom:8px">Vyber všechny správné možnosti:</div><div class="options">`;
     q.options.forEach((o, i) => {
-      let cls = "opt-btn";
       const checked = sel.includes(i);
+      let cls = "opt-btn";
       if (isAnswered) {
         if (o.ok && checked) cls += " correct";
         else if (o.ok && !checked) cls += " correct-missed";
-        else if (checked && !o.ok) cls += " wrong";
+        else if (!o.ok && checked) cls += " wrong";
       } else if (checked) {
         cls += " selected";
       }
-      html += `<button class="${cls}" data-mopt="${i}" ${isAnswered ? "disabled" : ""}>
-        <span class="opt-mark">${i + 1}. ${checked ? "☑" : "☐"}</span>
+      html += `<button class="${cls}" data-mopt="${i}" ${isAnswered && !opts.allowChange ? "disabled" : ""}>
+        <span class="opt-mark">${checked ? "☑" : "☐"}</span>
         <div>${o.text}</div>
       </button>`;
     });
     html += `</div>`;
     if (!isAnswered && !opts.hideInstantBtn) {
-      html += `<div class="controls"><button class="btn" id="checkMultiBtn">Vyhodnotit výběr</button></div>`;
-    } else if (isAnswered && q.explain) {
-      html += `<div class="explain-box">${q.explain}</div>`;
+      html += `<div class="controls"><button class="btn" id="checkMultiBtn">Zkontrolovat výběr</button></div>`;
+    }
+    if (isAnswered && q.explain) {
+      const ok = evaluateAnswer(q, userAns);
+      html += `<div class="explain-box ${ok ? 'ok' : 'bad'}"><b>${ok ? "Správně!" : "Chybný výběr."}</b>
+${q.explain}</div>`;
     }
   } else if (q.type === "input") {
     const val = typeof userAns === "string" ? userAns : "";
-    const ok = isAnswered ? checkSingleField(val, q.accept, q) : false;
+    const ok = isAnswered ? evaluateAnswer(q, val) : false;
     html += `<div class="input-row">
       <input type="text" id="textAnsInput" class="${isAnswered ? (ok ? 'inp-ok' : 'inp-bad') : ''}" placeholder="Zadej odpověď..." value="${val.replace(/"/g, '&quot;')}" ${isAnswered ? "disabled" : ""}>
-      ${!isAnswered && !opts.hideInstantBtn ? `<button class="btn" id="checkInputBtn">Zkontrolovat</button>` : ""}
+      ${!isAnswered && !opts.hideInstantBtn ? `<button class="btn" id="checkInputBtn">Ověřit</button>` : ""}
     </div>`;
-    if (q.isBoolInput && !isAnswered) {
-      html += `<div class="bool-keypad" id="boolKeypad">
-        <button type="button" class="bool-key" data-ins="a">a</button>
-        <button type="button" class="bool-key" data-ins="b">b</button>
-        <button type="button" class="bool-key" data-ins="c">c</button>
-        <button type="button" class="bool-key" data-ins="d">d</button>
-        <button type="button" class="bool-key neg-var" data-ins="a'">a'</button>
-        <button type="button" class="bool-key neg-var" data-ins="b'">b'</button>
-        <button type="button" class="bool-key neg-var" data-ins="c'">c'</button>
-        <button type="button" class="bool-key neg-var" data-ins="d'">d'</button>
-        <button type="button" class="bool-key op" data-ins=" * ">· (AND)</button>
-        <button type="button" class="bool-key op" data-ins=" + ">+ (OR)</button>
-        <button type="button" class="bool-key op" data-ins="'">' (neg)</button>
-        <button type="button" class="bool-key op" data-ins="(">(</button>
-        <button type="button" class="bool-key op" data-ins=")">)</button>
-        <button type="button" class="bool-key op" data-ins="0">0</button>
-        <button type="button" class="bool-key op" data-ins="1">1</button>
-        <button type="button" class="bool-key act" data-act="bksp">⌫</button>
-        <button type="button" class="bool-key act" data-act="clear">Smazat</button>
-      </div>`;
+    if (!isAnswered && q.isBoolInput) {
+      html += renderBoolKeypad(true);
     }
     if (isAnswered) {
       html += `<div class="explain-box ${ok ? 'ok' : 'bad'}">
-        <b>${ok ? "Správně!" : "Chyba."}</b> Správná odpověď: <code>${q.answer}</code>\n\n${q.explain || ""}
+        <b>${ok ? "Správně!" : `Chyba. Správná odpověď: ${q.answer}`}</b>
+
+${q.explain || ""}
       </div>`;
     }
   } else if (q.type === "multifield") {
     const vals = Array.isArray(userAns) ? userAns : [];
-    html += `<div class="fields-grid">`;
     let allOk = true;
+    html += `<div class="fields-grid">`;
     q.fields.forEach((f, idx) => {
       const v = vals[idx] || "";
       const fOk = isAnswered ? checkSingleField(v, f.accept) : false;
@@ -4310,7 +4570,9 @@ function renderQuestionCard(q, opts = {}) {
       html += `<div class="controls"><button class="btn" id="checkMfBtn">Zkontrolovat odpovědi</button></div>`;
     } else if (isAnswered) {
       html += `<div class="explain-box ${allOk ? 'ok' : 'bad'}">
-        <b>${allOk ? "Všechna pole správně!" : "Částečně nebo chybně vyplněno."}</b>\n\n${q.explain || ""}
+        <b>${allOk ? "Všechna pole správně!" : "Částečně nebo chybně vyplněno."}</b>
+
+${q.explain || ""}
       </div>`;
     }
   }
@@ -4339,9 +4601,55 @@ function submitExam(autoExpired = false) {
     clearInterval(examTimerInterval);
     examTimerInterval = null;
   }
+  let totalScore = 0;
+  let maxTotal = 0;
+  let correctCount = 0;
+  let wrongCount = 0;
+  let unansweredCount = 0;
   qz.questions.forEach((item, i) => {
-    if (isQuestionFilled(item, qz.answers[i])) {
+    const w = item.examPoints || item.points || 1;
+    maxTotal += w;
+    const filled = isQuestionFilled(item, qz.answers[i]);
+    const sc = scoreQuestion(item, qz.answers[i], w);
+    totalScore += sc;
+    if (!filled) unansweredCount++;
+    else if (sc >= w - 0.001) correctCount++;
+    else wrongCount++;
+
+    if (filled) {
       state.qStatus[item.id] = classifyQuestionPhase(item, qz.answers[i]);
+    }
+  });
+  totalScore = Math.max(0, Math.round(totalScore * 100) / 100);
+  const pct = maxTotal > 0 ? Math.round((totalScore / maxTotal) * 100) : 0;
+  const passed = totalScore >= 20;
+  const now = new Date();
+  const dateStr = now.toLocaleDateString("cs-CZ", { day: "2-digit", month: "2-digit", year: "numeric" }) + " " +
+                  now.toLocaleTimeString("cs-CZ", { hour: "2-digit", minute: "2-digit" });
+
+  if (!Array.isArray(state.examHistory)) state.examHistory = [];
+  state.examHistory.unshift({
+    id: Date.now(),
+    date: dateStr,
+    score: totalScore,
+    maxScore: maxTotal,
+    pct,
+    passed,
+    correct: correctCount,
+    wrong: wrongCount,
+    unanswered: unansweredCount,
+    durationMin: qz.durationMin || state.examDurationMin || 45,
+    autoExpired,
+    quizSnapshot: {
+      title: qz.title,
+      questions: qz.questions,
+      answers: qz.answers,
+      submitted: true,
+      autoExpired,
+      showSummaryScreen: false,
+      durationMin: qz.durationMin || state.examDurationMin || 45,
+      endTime: qz.endTime,
+      idx: 0
     }
   });
   saveState();
@@ -4411,30 +4719,181 @@ function render() {
   });
 
   if (state.tab === "teorie") {
-    app.innerHTML = window.THEORY.map(t => `
-      <div class="card">
-        <h2>${t.title}</h2>
-        ${t.body}
+    const overall = getOverallTheoryProgress();
+
+    // 1. Pohled: Úvodní deska s tlačítky pro každý okruh teorie + progress bar
+    if (!state.activeTheoryId) {
+      let html = `
+        <div class="theory-progress-box">
+          <div class="theory-progress-top">
+            <span>Naučená teorie (propojeno s otázkami): ${overall.pct} %</span>
+            <span style="color:var(--muted);font-size:0.82rem">${overall.mastered} / ${overall.total} otázek · ${overall.completedTopics} / ${overall.totalTopics} okruhů</span>
+          </div>
+          <div class="theory-progress-bar">
+            <div class="theory-progress-fill" style="width:${overall.pct}%"></div>
+          </div>
+        </div>
+        <div class="theory-grid">
+      `;
+      window.THEORY.forEach(t => {
+        const st = getTheoryTopicStats(t.topic);
+        const topicPct = st.total > 0 ? Math.round((st.mastered / st.total) * 100) : 0;
+        html += `
+          <button type="button" class="theory-tile ${st.completed ? 'completed' : ''}" data-open-theory="${t.id}">
+            <div class="theory-tile-title">${t.title}</div>
+            <div class="theory-tile-meta">
+              <span>${st.mastered} / ${st.total} otázek (${topicPct} %)</span>
+              <span class="theory-tile-badge">${st.completed ? '✓ Splněno' : 'Otevřít →'}</span>
+            </div>
+          </button>
+        `;
+      });
+      html += `</div>`;
+      app.innerHTML = html;
+      app.querySelectorAll("[data-open-theory]").forEach(btn => {
+        btn.onclick = () => openTheoryTopic(btn.dataset.openTheory);
+      });
+      return;
+    }
+
+    // 2. Pohled: Konkrétní okruh teorie + na spodku blok s otázkami k tomuto tématu
+    const currentTheory = window.THEORY.find(t => t.id === state.activeTheoryId) || window.THEORY[0];
+    const topicStats = getTheoryTopicStats(currentTheory.topic);
+    if (!state.theoryPool || state.theoryPool.length === 0 || state.theoryPool[0].topic !== currentTheory.topic) {
+      buildTheoryPracticePool(currentTheory.topic, false);
+    }
+    if (state.theoryQIdx >= state.theoryPool.length) state.theoryQIdx = 0;
+    const tq = state.theoryPool[state.theoryQIdx];
+    const tqPhase = getQPhase(tq.id);
+    const tqPhaseLabel = tqPhase === "mastered" ? "🟢 Umí" : tqPhase === "partial" ? "🟡 Umí částečně" : tqPhase === "unknown" ? "🔴 Neví" : "🔵 Nové";
+
+    let html = `
+      <div class="theory-progress-box">
+        <div class="theory-progress-top">
+          <span>Celkový postup teorie: ${overall.pct} %</span>
+          <span style="color:var(--muted);font-size:0.82rem">${overall.mastered} / ${overall.total} otázek · ${overall.completedTopics} / ${overall.totalTopics} okruhů</span>
+        </div>
+        <div class="theory-progress-bar">
+          <div class="theory-progress-fill" style="width:${overall.pct}%"></div>
+        </div>
       </div>
-    `).join("");
+
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px;flex-wrap:wrap">
+        <button type="button" class="btn sec" id="backToTheoryBoardBtn">← Zpět na desku teorie</button>
+        <span class="badge ${topicStats.completed ? '' : 'pts'}" style="${topicStats.completed ? 'background:var(--ok-bg);color:var(--ok);border-color:var(--ok);' : ''}">
+          ${topicStats.completed ? '✓ Okruh splněn' : 'Okruh'}: ${topicStats.mastered} / ${topicStats.total} správně
+        </span>
+      </div>
+
+      <div class="card">
+        <h2>${currentTheory.title}</h2>
+        ${currentTheory.body}
+      </div>
+
+      <div class="theory-practice-block">
+        <div class="theory-practice-head">
+          <h3 style="margin:0;color:var(--accent);font-size:1.05rem">Procvičení okruhu (${topicStats.mastered}/${topicStats.total} zvládnuto)</h3>
+          <div style="display:flex;gap:6px;flex-wrap:wrap">
+            <button type="button" class="pill-filter" id="theoryOnlyUnmasteredBtn">Jen nezvládnuté (${topicStats.total - topicStats.mastered})</button>
+            <button type="button" class="pill-filter" id="theoryAllTopicQBtn">Všechny (${topicStats.total})</button>
+          </div>
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;font-size:0.85rem;color:var(--muted)">
+          <span>Otázka ${state.theoryQIdx + 1} z ${state.theoryPool.length}</span>
+          <span>${tqPhaseLabel}</span>
+        </div>
+        ${renderQuestionCard(tq, { answered: !!tq._answered, userAns: tq._tempAns })}
+        <div class="controls">
+          <button type="button" class="btn sec" id="theoryPrevQBtn" ${state.theoryQIdx === 0 ? "disabled" : ""}>← Předchozí</button>
+          <button type="button" class="btn sec" id="theoryResetQBtn">Zkusit znovu</button>
+          <button type="button" class="btn" id="theoryNextQBtn" ${state.theoryQIdx >= state.theoryPool.length - 1 ? "disabled" : ""}>Další →</button>
+        </div>
+      </div>
+    `;
+
+    app.innerHTML = html;
+
+    document.getElementById("backToTheoryBoardBtn").onclick = () => {
+      state.activeTheoryId = null;
+      saveState();
+      render();
+    };
+    document.getElementById("theoryOnlyUnmasteredBtn").onclick = () => {
+      buildTheoryPracticePool(currentTheory.topic, true);
+      render();
+    };
+    document.getElementById("theoryAllTopicQBtn").onclick = () => {
+      buildTheoryPracticePool(currentTheory.topic, false);
+      render();
+    };
+    app.querySelectorAll("[data-star]").forEach(b => b.onclick = () => {
+      toggleStar(b.dataset.star);
+      render();
+    });
+    bindQuestionEvents(tq, () => render());
+    document.getElementById("theoryPrevQBtn").onclick = () => { state.theoryQIdx--; render(); };
+    document.getElementById("theoryNextQBtn").onclick = () => { state.theoryQIdx++; render(); };
+    document.getElementById("theoryResetQBtn").onclick = () => { tq._answered = false; tq._tempAns = null; render(); };
     return;
   }
 
   if (state.tab === "otazky") {
     const starredCount = Object.keys(state.starred).filter(id => window.QUESTIONS.some(q => q.id === id)).length;
-    const topics = ["Vše", "Označené", ...new Set(window.QUESTIONS.map(q => q.topic)), "Náhodná"];
     const totalTeorie = window.QUESTIONS.filter(q => isTheoreticalQuestion(q)).length;
     const totalPraxe = window.QUESTIONS.length - totalTeorie;
+    const isAllTopicsSelected = state.specialTopicMode === null && (!state.selectedTopics || state.selectedTopics.length === 0);
 
-    if (state.topicFilter === "Náhodná") {
-      const rq = state.randomPracticeQ;
-      let html = `<div class="filter-bar">`;
-      topics.forEach(t => {
-        const label = t === "Označené" ? `★ Označené (${starredCount})` : t === "Náhodná" ? "🎲 Náhodná" : t;
-        const extraCls = t === "Označené" ? " star-filter" : "";
-        html += `<button class="pill-filter${extraCls} ${state.topicFilter === t ? 'active' : ''}" data-topic="${t}">${label}</button>`;
+    const renderTopicMultiBar = () => {
+      let bar = `<div class="filter-bar">`;
+      bar += `<button class="pill-filter ${isAllTopicsSelected ? 'active' : ''}" data-topic-all>Vše (${window.QUESTIONS.length})</button>`;
+      bar += `<button class="pill-filter star-filter ${state.specialTopicMode === 'Označené' ? 'active' : ''}" data-topic-special="Označené">★ Označené (${starredCount})</button>`;
+      ALL_TOPICS.forEach(t => {
+        const active = state.specialTopicMode === null && state.selectedTopics.includes(t);
+        const cnt = getTopicQuestions(t).length;
+        bar += `<button class="pill-filter ${active ? 'active' : ''}" data-topic-multi="${t}">${active ? '✓ ' : ''}${t} (${cnt})</button>`;
       });
-      html += `</div>`;
+      bar += `<button class="pill-filter ${state.specialTopicMode === 'Náhodná' ? 'active' : ''}" data-topic-special="Náhodná">🎲 Náhodná</button>`;
+      bar += `</div>`;
+      if (state.specialTopicMode === null && state.selectedTopics.length > 0) {
+        bar += `<div style="font-size:0.78rem;color:var(--muted);margin:-6px 0 10px">Vybrané okruhy (${state.selectedTopics.length}): kliknutím na další okruh ho přidáš nebo odebereš.</div>`;
+      }
+      return bar;
+    };
+
+    const bindTopicMultiBar = () => {
+      const allBtn = app.querySelector("[data-topic-all]");
+      if (allBtn) allBtn.onclick = () => {
+        state.specialTopicMode = null;
+        state.selectedTopics = [];
+        rebuildPracticePool(state.phaseFilter, state.kindFilter);
+        saveState();
+        render();
+      };
+      app.querySelectorAll("[data-topic-multi]").forEach(b => b.onclick = () => {
+        const t = b.dataset.topicMulti;
+        state.specialTopicMode = null;
+        const idx = state.selectedTopics.indexOf(t);
+        if (idx >= 0) state.selectedTopics.splice(idx, 1);
+        else state.selectedTopics.push(t);
+        if (state.selectedTopics.length === ALL_TOPICS.length) {
+          state.selectedTopics = [];
+        }
+        rebuildPracticePool(state.phaseFilter, state.kindFilter);
+        saveState();
+        render();
+      });
+      app.querySelectorAll("[data-topic-special]").forEach(b => b.onclick = () => {
+        state.specialTopicMode = b.dataset.topicSpecial;
+        if (state.specialTopicMode !== "Náhodná") {
+          rebuildPracticePool(state.phaseFilter, state.kindFilter);
+        }
+        render();
+      });
+    };
+
+    if (state.specialTopicMode === "Náhodná") {
+      const rq = state.randomPracticeQ;
+      let html = renderTopicMultiBar();
       html += `<div class="card" style="padding:12px 14px">
         <div style="font-size:0.86rem;color:var(--muted)">Režim <b>Náhodná</b> generuje procedurální příklady na procvičení (nezapočítává se do statistik pevných otázek).</div>
       </div>`;
@@ -4444,11 +4903,7 @@ function render() {
         <button class="btn" id="nextRandomPracticeBtn">Další náhodná ↻</button>
       </div>`;
       app.innerHTML = html;
-      app.querySelectorAll("[data-topic]").forEach(b => b.onclick = () => {
-        state.topicFilter = b.dataset.topic;
-        if (state.topicFilter !== "Náhodná") rebuildPracticePool(state.topicFilter, state.phaseFilter, state.kindFilter);
-        render();
-      });
+      bindTopicMultiBar();
       bindQuestionEvents(rq, () => render(), true);
       document.getElementById("resetRandomPracticeBtn").onclick = () => {
         rq._answered = false;
@@ -4462,18 +4917,26 @@ function render() {
       return;
     }
 
-    let topicSubset = getFilteredQuestionsByTopicAndKind(state.topicFilter, state.kindFilter);
+    let topicSubset = getFilteredQuestionsByTopicAndKind(state.kindFilter);
 
-    if (!state.practicePool || (state.practicePool.length === 0 && state.topicFilter === "Vše" && state.phaseFilter === "Vše" && state.kindFilter === "Vše")) {
-      rebuildPracticePool(state.topicFilter, state.phaseFilter, state.kindFilter);
+    if (!state.practicePool || (state.practicePool.length === 0 && isAllTopicsSelected && state.phaseFilter === "Vše" && state.kindFilter === "Vše")) {
+      rebuildPracticePool(state.phaseFilter, state.kindFilter);
     }
     const filtered = state.practicePool;
 
     const kindSuffix = state.kindFilter === "teorie" ? " · Teoretické" : state.kindFilter === "praxe" ? " · Praktické" : "";
+    const trackerTitle = state.specialTopicMode === "Označené"
+      ? "Tracker: Označené"
+      : isAllTopicsSelected
+        ? "Tracker otázek (celkem)"
+        : state.selectedTopics.length === 1
+          ? `Tracker: ${state.selectedTopics[0]}`
+          : `Tracker: Vybrané okruhy (${state.selectedTopics.length})`;
+
     let html = renderPhaseTracker(
       getQuestionStats(topicSubset),
       state.phaseFilter,
-      (state.topicFilter === "Vše" ? "Tracker otázek (celkem)" : `Tracker: ${state.topicFilter}`) + kindSuffix
+      trackerTitle + kindSuffix
     );
 
     html += `<div class="filter-bar" style="margin-bottom:8px">
@@ -4482,48 +4945,40 @@ function render() {
       <button class="pill-filter ${state.kindFilter === 'praxe' ? 'active' : ''}" data-kind="praxe">🧮 Jen praktické (${totalPraxe})</button>
     </div>`;
 
-    html += `<div class="filter-bar">`;
-    topics.forEach(t => {
-      const label = t === "Označené" ? `★ Označené (${starredCount})` : t === "Náhodná" ? "🎲 Náhodná" : t;
-      const extraCls = t === "Označené" ? " star-filter" : "";
-      html += `<button class="pill-filter${extraCls} ${state.topicFilter === t ? 'active' : ''}" data-topic="${t}">${label}</button>`;
-    });
-    html += `</div>`;
+    html += renderTopicMultiBar();
 
     if (filtered.length === 0) {
-      const isStarEmpty = state.topicFilter === "Označené" && state.phaseFilter === "Vše" && state.kindFilter === "Vše";
+      const isStarEmpty = state.specialTopicMode === "Označené" && state.phaseFilter === "Vše" && state.kindFilter === "Vše";
       html += `<div class="card">
         <h2>${isStarEmpty ? "Žádné označené otázky" : "Žádné otázky v tomto filtru"}</h2>
         <p style="color:var(--muted);font-size:0.92rem">${isStarEmpty
           ? "Zatím nemáš žádnou otázku označenou hvězdičkou. Klikni na tlačítko <b>☆ Označit</b> u libovolné otázky a objeví se tady."
-          : "Pro zvolenou kombinaci typu otázek (teoretické/praktické), okruhu a fáze znalosti nejsou žádné otázky."}</p>
+          : "Pro zvolenou kombinaci typu otázek (teoretické/praktické), okruhů a fáze znalosti nejsou žádné otázky."}</p>
         <button class="btn" id="backToAllBtn">Zobrazit všechny otázky</button>
       </div>`;
       app.innerHTML = html;
       app.querySelectorAll("[data-kind]").forEach(b => b.onclick = () => {
         state.kindFilter = b.dataset.kind;
-        rebuildPracticePool(state.topicFilter, state.phaseFilter, state.kindFilter);
+        rebuildPracticePool(state.phaseFilter, state.kindFilter);
         render();
       });
-      app.querySelectorAll("[data-topic]").forEach(b => b.onclick = () => {
-        state.topicFilter = b.dataset.topic;
-        if (state.topicFilter !== "Náhodná") rebuildPracticePool(state.topicFilter, state.phaseFilter, state.kindFilter);
-        render();
-      });
+      bindTopicMultiBar();
       app.querySelectorAll("[data-phase]").forEach(b => b.onclick = () => {
         const target = b.dataset.phase;
         state.phaseFilter = (state.phaseFilter === target && target !== "Vše") ? "Vše" : target;
-        rebuildPracticePool(state.topicFilter, state.phaseFilter, state.kindFilter);
+        rebuildPracticePool(state.phaseFilter, state.kindFilter);
         render();
       });
       app.querySelectorAll("[data-reset-tracker]").forEach(b => b.onclick = () => {
         if (resetQuestionsProgress(true)) render();
       });
       document.getElementById("backToAllBtn").onclick = () => {
-        state.topicFilter = "Vše";
+        state.specialTopicMode = null;
+        state.selectedTopics = [];
         state.kindFilter = "Vše";
         state.phaseFilter = "Vše";
-        rebuildPracticePool("Vše", "Vše", "Vše");
+        rebuildPracticePool("Vše", "Vše");
+        saveState();
         render();
       };
       return;
@@ -4557,31 +5012,27 @@ function render() {
 
     app.querySelectorAll("[data-kind]").forEach(b => b.onclick = () => {
       state.kindFilter = b.dataset.kind;
-      rebuildPracticePool(state.topicFilter, state.phaseFilter, state.kindFilter);
+      rebuildPracticePool(state.phaseFilter, state.kindFilter);
       render();
     });
-    app.querySelectorAll("[data-topic]").forEach(b => b.onclick = () => {
-      state.topicFilter = b.dataset.topic;
-      rebuildPracticePool(state.topicFilter, state.phaseFilter, state.kindFilter);
-      render();
-    });
+    bindTopicMultiBar();
     app.querySelectorAll("[data-phase]").forEach(b => b.onclick = () => {
       const target = b.dataset.phase;
       state.phaseFilter = (state.phaseFilter === target && target !== "Vše") ? "Vše" : target;
-      rebuildPracticePool(state.topicFilter, state.phaseFilter, state.kindFilter);
+      rebuildPracticePool(state.phaseFilter, state.kindFilter);
       render();
     });
     app.querySelectorAll("[data-reset-tracker]").forEach(b => b.onclick = () => {
       if (resetQuestionsProgress(true)) render();
     });
     document.getElementById("reshufflePracticeBtn").onclick = () => {
-      rebuildPracticePool(state.topicFilter, state.phaseFilter, state.kindFilter);
+      rebuildPracticePool(state.phaseFilter, state.kindFilter);
       render();
     };
     app.querySelectorAll("[data-star]").forEach(b => b.onclick = () => {
       const qId = b.dataset.star;
       toggleStar(qId);
-      if (state.topicFilter === "Označené" && !state.starred[qId]) {
+      if (state.specialTopicMode === "Označené" && !state.starred[qId]) {
         state.practicePool = state.practicePool.filter(item => item.id !== qId);
         if (state.qIdx >= state.practicePool.length) state.qIdx = Math.max(0, state.practicePool.length - 1);
       }
@@ -4630,11 +5081,12 @@ function render() {
     };
     app.querySelectorAll("[data-jump]").forEach(el => el.onclick = () => {
       const targetQ = window.QUESTIONS[Number(el.dataset.jump)];
-      state.topicFilter = "Vše";
+      state.specialTopicMode = null;
+      state.selectedTopics = [];
       state.kindFilter = "Vše";
       state.phaseFilter = "Vše";
       if (!state.practicePool || state.practicePool.length !== window.QUESTIONS.length) {
-        rebuildPracticePool("Vše", "Vše", "Vše");
+        rebuildPracticePool("Vše", "Vše");
       }
       const foundIdx = state.practicePool.findIndex(item => item.id === targetQ.id);
       state.qIdx = foundIdx >= 0 ? foundIdx : 0;
@@ -4657,7 +5109,7 @@ function render() {
           <p style="color:var(--muted);font-size:0.92rem;margin-bottom:14px">
             Simulace ostré zkoušky na FEI VŠB-TUO. Otázky se zobrazí až po spuštění testu.
           </p>
-          <div style="background:#080808;border:1px solid var(--border);border-radius:10px;padding:12px 14px;margin-bottom:16px;font-size:0.88rem">
+          <div style="background:#14181f;box-shadow:inset 0 1px 2px rgba(0,0,0,0.3);border:1px solid var(--border);border-radius:10px;padding:12px 14px;margin-bottom:16px;font-size:0.88rem">
             <div style="margin-bottom:6px">• Počet úloh: <b>25 otázek</b> (celkem <b>56 bodů</b>)</div>
             <div style="margin-bottom:6px">• Hranice úspěchu (prospěl): <b>minimálně 20 bodů</b></div>
             <div style="margin-bottom:6px">• Otázky typu <b>Ano / Ne</b> (Pravda / Nepravda): při špatné odpovědi <b>záporné body</b>, bez odpovědi <b>0 bodů</b></div>
@@ -4670,6 +5122,33 @@ function render() {
             </select>
           </div>
           <button class="btn ok" id="startExamBtn" style="width:100%;padding:12px 16px;font-size:1rem">▶ Spustit zkoušku</button>
+
+          <div style="margin-top:22px;padding-top:16px;border-top:1px solid var(--border)">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px">
+              <h3 style="margin:0;font-size:1rem;color:var(--accent)">Historie pokusů (${(state.examHistory || []).length})</h3>
+              ${(state.examHistory || []).length > 0 ? `<button type="button" class="pill-filter" id="clearExamHistoryBtn" style="padding:3px 9px;font-size:0.75rem;color:#fca5a5;border-color:rgba(239,68,68,0.45)">↺ Vymazat historii</button>` : ""}
+            </div>
+            ${(state.examHistory || []).length === 0
+              ? `<div style="background:#14181f;border:1px solid var(--border);border-radius:10px;padding:12px 14px;font-size:0.86rem;color:var(--muted)">Zatím nemáš žádné dokončené pokusy. Po odevzdání zkoušky se zde zobrazí tvé výsledky.</div>`
+              : `<div style="display:flex;flex-direction:column;gap:8px">
+                  ${state.examHistory.map((h, idx) => `
+                    <div style="background:#14181f;border:1px solid ${h.passed ? 'rgba(46,160,99,0.45)' : 'rgba(224,90,90,0.45)'};border-radius:10px;padding:10px 12px;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap">
+                      <div>
+                        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+                          <span style="font-weight:800;font-size:0.84rem;color:${h.passed ? 'var(--ok)' : 'var(--bad)'}">${h.passed ? '✓ PROSPĚL' : '✗ NEPROSPĚL'}</span>
+                          <span style="font-weight:700;font-size:0.9rem;color:#e5e7eb">${h.score} / ${h.maxScore} b. (${h.pct} %)</span>
+                          <span style="font-size:0.78rem;color:var(--muted)">· ${h.date}</span>
+                        </div>
+                        <div style="font-size:0.78rem;color:var(--muted);margin-top:3px">
+                          Správně: <b style="color:var(--ok)">${h.correct}</b> · Chybně/část.: <b style="color:var(--bad)">${h.wrong}</b> · Bez odp.: <b>${h.unanswered}</b> · Limit: ${h.durationMin} min${h.autoExpired ? ' (vypršel čas)' : ''}
+                        </div>
+                      </div>
+                      ${h.quizSnapshot ? `<button type="button" class="btn sec" data-view-history="${idx}" style="padding:6px 10px;font-size:0.8rem">Prohlédnout</button>` : ""}
+                    </div>
+                  `).join("")}
+                </div>`
+            }
+          </div>
         </div>
       `;
       const preSel = document.getElementById("preExamDurationSelect");
@@ -4679,11 +5158,40 @@ function render() {
       document.getElementById("startExamBtn").onclick = () => {
         startExam(Number(preSel.value));
       };
+      const clearHistBtn = document.getElementById("clearExamHistoryBtn");
+      if (clearHistBtn) {
+        clearHistBtn.onclick = () => {
+          if (confirm("Opravdu chceš smazat celou historii pokusů ze zkoušky?")) {
+            state.examHistory = [];
+            saveState();
+            render();
+          }
+        };
+      }
+      app.querySelectorAll("[data-view-history]").forEach(btn => {
+        btn.onclick = () => {
+          const item = state.examHistory[Number(btn.dataset.viewHistory)];
+          if (item && item.quizSnapshot) {
+            state.quiz = JSON.parse(JSON.stringify(item.quizSnapshot));
+            state.quiz.showSummaryScreen = true;
+            render();
+          }
+        };
+      });
       return;
     }
 
     const qz = state.quiz;
-    const maxTotal = qz.questions.reduce((acc, item) => acc + item.examPoints, 0);
+    if (!Array.isArray(qz.questions) || qz.questions.length === 0) {
+      state.quiz = null;
+      saveState();
+      render();
+      return;
+    }
+    if (typeof qz.idx !== "number" || qz.idx < 0 || qz.idx >= qz.questions.length) {
+      qz.idx = 0;
+    }
+    const maxTotal = qz.questions.reduce((acc, item) => acc + (item.examPoints || item.points || 1), 0);
 
     // B) Samostatný výsledkový screen bezprostředně po ukončení zkoušky
     if (qz.submitted && qz.showSummaryScreen) {
@@ -4717,15 +5225,15 @@ function render() {
             Minimum pro úspěšné složení zkoušky: <b>20 bodů</b>
           </div>
           <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:20px;text-align:center">
-            <div style="background:#080808;border:1px solid var(--border);border-radius:9px;padding:10px 6px">
+            <div style="background:#14181f;box-shadow:inset 0 1px 2px rgba(0,0,0,0.3);border:1px solid var(--border);border-radius:9px;padding:10px 6px">
               <div style="font-size:0.75rem;color:var(--muted)">Plný počet</div>
               <div style="font-size:1.15rem;font-weight:800;color:var(--ok)">${correctCount}</div>
             </div>
-            <div style="background:#080808;border:1px solid var(--border);border-radius:9px;padding:10px 6px">
+            <div style="background:#14181f;box-shadow:inset 0 1px 2px rgba(0,0,0,0.3);border:1px solid var(--border);border-radius:9px;padding:10px 6px">
               <div style="font-size:0.75rem;color:var(--muted)">Chybně / část.</div>
               <div style="font-size:1.15rem;font-weight:800;color:var(--bad)">${wrongCount}</div>
             </div>
-            <div style="background:#080808;border:1px solid var(--border);border-radius:9px;padding:10px 6px">
+            <div style="background:#14181f;box-shadow:inset 0 1px 2px rgba(0,0,0,0.3);border:1px solid var(--border);border-radius:9px;padding:10px 6px">
               <div style="font-size:0.75rem;color:var(--muted)">Nezodpovězeno</div>
               <div style="font-size:1.15rem;font-weight:800;color:var(--muted)">${unansweredCount}</div>
             </div>
@@ -5104,16 +5612,59 @@ function render() {
   }
 
   if (state.tab === "karticky") {
-    const cStats = getCardStats();
-    let html = renderPhaseTracker(cStats, state.cardFilter, "Tracker kartiček");
+    const topicIndices = getFilteredCardIndicesByTopics();
+    const cStats = getCardStats(topicIndices);
+    const isAllCardTopics = !state.cardSelectedTopics || state.cardSelectedTopics.length === 0;
+    const cardTrackerTitle = isAllCardTopics
+      ? "Tracker kartiček (celkem)"
+      : state.cardSelectedTopics.length === 1
+        ? `Tracker kartiček: ${state.cardSelectedTopics[0]}`
+        : `Tracker kartiček: Vybrané okruhy (${state.cardSelectedTopics.length})`;
+
+    let html = renderPhaseTracker(cStats, state.cardFilter, cardTrackerTitle);
+
+    html += `<div class="filter-bar">`;
+    html += `<button class="pill-filter ${isAllCardTopics ? 'active' : ''}" data-card-topic-all>Vše (${window.CARDS.length})</button>`;
+    ALL_TOPICS.forEach(t => {
+      const active = state.cardSelectedTopics.includes(t);
+      const cnt = window.CARDS.filter(c => c.topic === t).length;
+      html += `<button class="pill-filter ${active ? 'active' : ''}" data-card-topic-multi="${t}">${active ? '✓ ' : ''}${t} (${cnt})</button>`;
+    });
+    html += `</div>`;
+    if (state.cardSelectedTopics.length > 0) {
+      html += `<div style="font-size:0.78rem;color:var(--muted);margin:-6px 0 10px">Vybrané okruhy (${state.cardSelectedTopics.length}): kliknutím na další okruh ho přidáš nebo odebereš.</div>`;
+    }
+
+    const bindCardTopicBar = () => {
+      const allBtn = app.querySelector("[data-card-topic-all]");
+      if (allBtn) allBtn.onclick = () => {
+        state.cardSelectedTopics = [];
+        rebuildCardPool(state.cardFilter);
+        saveState();
+        render();
+      };
+      app.querySelectorAll("[data-card-topic-multi]").forEach(b => b.onclick = () => {
+        const t = b.dataset.cardTopicMulti;
+        const idx = state.cardSelectedTopics.indexOf(t);
+        if (idx >= 0) state.cardSelectedTopics.splice(idx, 1);
+        else state.cardSelectedTopics.push(t);
+        if (state.cardSelectedTopics.length === ALL_TOPICS.length) {
+          state.cardSelectedTopics = [];
+        }
+        rebuildCardPool(state.cardFilter);
+        saveState();
+        render();
+      });
+    };
 
     if (!state.cardPool || state.cardPool.length === 0) {
       html += `<div class="card">
-        <h2>Žádné kartičky v této fázi</h2>
-        <p style="color:var(--muted);font-size:0.92rem">Pro zvolený stav znalosti tu teď nejsou žádné kartičky.</p>
+        <h2>Žádné kartičky v tomto filtru</h2>
+        <p style="color:var(--muted);font-size:0.92rem">Pro zvolený filtr okruhů a stavu znalosti tu teď nejsou žádné kartičky.</p>
         <button class="btn" id="resetCardFilterBtn">Zobrazit všech ${window.CARDS.length} kartiček</button>
       </div>`;
       app.innerHTML = html;
+      bindCardTopicBar();
       app.querySelectorAll("[data-phase]").forEach(b => b.onclick = () => {
         const target = b.dataset.phase;
         state.cardFilter = (state.cardFilter === target && target !== "Vše") ? "Vše" : target;
@@ -5124,8 +5675,10 @@ function render() {
         if (resetCardsProgress(true)) render();
       });
       document.getElementById("resetCardFilterBtn").onclick = () => {
+        state.cardSelectedTopics = [];
         state.cardFilter = "Vše";
         rebuildCardPool("Vše");
+        saveState();
         render();
       };
       return;
@@ -5139,7 +5692,7 @@ function render() {
 
     html += `
       <div style="display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:0.85rem;margin-bottom:8px;gap:8px;flex-wrap:wrap">
-        <span>Kartička ${state.cardIdx + 1} / ${state.cardPool.length} (kliknutím otočíš)</span>
+        <span>Kartička ${state.cardIdx + 1} / ${state.cardPool.length} · <span class="badge" style="margin:0">${c.topic}</span></span>
         <div style="display:flex;align-items:center;gap:8px">
           <button class="pill-filter" id="shuffleCardsBtn">🔀 Zamíchat</button>
           <span>${cPhaseLabel}</span>
@@ -5162,6 +5715,7 @@ function render() {
     `;
     app.innerHTML = html;
 
+    bindCardTopicBar();
     app.querySelectorAll("[data-phase]").forEach(b => b.onclick = () => {
       const target = b.dataset.phase;
       state.cardFilter = (state.cardFilter === target && target !== "Vše") ? "Vše" : target;
@@ -5505,12 +6059,17 @@ document.addEventListener("keydown", (e) => {
     return;
   }
 
-  // --- REŽIM OTÁZKY / ZKOUŠKA / GENERÁTOR ---
-  if (state.tab === "otazky" || state.tab === "zkouska" || state.tab === "generator") {
+  // --- REŽIM TEORIE (detail) / OTÁZKY / ZKOUŠKA / GENERÁTOR ---
+  if ((state.tab === "teorie" && state.activeTheoryId) || state.tab === "otazky" || state.tab === "zkouska" || state.tab === "generator") {
     let curQ = null;
     let isAnswered = false;
-    if (state.tab === "otazky") {
-      if (state.topicFilter === "Náhodná") {
+    if (state.tab === "teorie" && state.activeTheoryId) {
+      if (state.theoryPool && state.theoryPool.length > 0) {
+        curQ = state.theoryPool[state.theoryQIdx];
+      }
+      isAnswered = curQ ? !!curQ._answered : false;
+    } else if (state.tab === "otazky") {
+      if (state.specialTopicMode === "Náhodná") {
         curQ = state.randomPracticeQ;
       } else if (state.practicePool && state.practicePool.length > 0) {
         curQ = state.practicePool[state.qIdx];
@@ -5551,8 +6110,11 @@ document.addEventListener("keydown", (e) => {
       const isTheory = (curQ.type === "single" || curQ.type === "multi");
 
       const goNext = () => {
-        if (state.tab === "otazky") {
-          if (state.topicFilter === "Náhodná") {
+        if (state.tab === "teorie") {
+          const btn = document.getElementById("theoryNextQBtn");
+          if (btn && !btn.disabled) btn.click();
+        } else if (state.tab === "otazky") {
+          if (state.specialTopicMode === "Náhodná") {
             const btn = document.getElementById("nextRandomPracticeBtn");
             if (btn) btn.click();
           } else {
@@ -5592,8 +6154,11 @@ document.addEventListener("keydown", (e) => {
     // 3) Šipka doprava (ArrowRight) = force další otázka (pokud nepíšeme do textového pole)
     if (!isTyping && e.key === "ArrowRight") {
       e.preventDefault();
-      if (state.tab === "otazky") {
-        if (state.topicFilter === "Náhodná") {
+      if (state.tab === "teorie") {
+        const btn = document.getElementById("theoryNextQBtn");
+        if (btn && !btn.disabled) btn.click();
+      } else if (state.tab === "otazky") {
+        if (state.specialTopicMode === "Náhodná") {
           const btn = document.getElementById("nextRandomPracticeBtn");
           if (btn) btn.click();
         } else {
@@ -5613,7 +6178,10 @@ document.addEventListener("keydown", (e) => {
     // 4) Šipka doleva (ArrowLeft) nebo Backspace = předchozí otázka (pokud nepíšeme do textového pole)
     if (!isTyping && (e.key === "ArrowLeft" || e.key === "Backspace")) {
       e.preventDefault();
-      if (state.tab === "otazky") {
+      if (state.tab === "teorie") {
+        const btn = document.getElementById("theoryPrevQBtn");
+        if (btn && !btn.disabled) btn.click();
+      } else if (state.tab === "otazky") {
         const btn = document.getElementById("prevQ");
         if (btn && !btn.disabled) btn.click();
       } else if (state.tab === "zkouska") {
