@@ -1,1 +1,1 @@
-https://vslyj.github.io/vsb-studium/
+https://vslyj.github.io/studium/
